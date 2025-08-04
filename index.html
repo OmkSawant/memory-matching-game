@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Matching Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Memory Game</h1>
+  <div class="stats">
+    <div>Moves: <span id="moves">0</span></div>
+    <div>Time: <span id="timer">0</span> sec</div>
+  </div>
+  <div id="game-board"></div>
+  <button id="restart-btn">Restart</button>
+
+  <div id="popup">
+    <div class="popup-content">
+      <h2>🎉 You Win!</h2>
+      <p id="final-stats"></p>
+      <button onclick="restartGame()">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
